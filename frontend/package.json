@@ -18,11 +18,11 @@
     "chart.js": "^4.6.3",
     "css-loader": "^7.1.5",
     "sass": "^1.109.0",
-    "sass-loader": "^17.1.1",
+    "sass-loader": "^17.2.0",
     "style-loader": "^4.0.0",
     "svg-gauge": "^1.0.7",
     "vazirmatn": "^33.0.3",
-    "webpack": "^5.114.0",
+    "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3"
   },
   "devDependencies": {
@@ -33,7 +33,7 @@
     "mini-css-extract-plugin": "^2.10.2",
     "postcss": "^8.5.35",
     "postcss-loader": "^8.2.2",
-    "rtlcss": "^4.4.0",
+    "rtlcss": "^4.5.0",
     "typescript": "^7.1.2"
   }
 }
