@@ -23,7 +23,7 @@
     "svg-gauge": "^1.0.7",
     "vazirmatn": "^33.0.3",
     "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3"
+    "webpack-cli": "^7.3.4"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
