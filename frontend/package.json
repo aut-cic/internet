@@ -15,15 +15,15 @@
     "@popperjs/core": "^2.11.8",
     "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
-    "chart.js": "^4.6.3",
+    "chart.js": "^4.6.4",
     "css-loader": "^7.1.5",
     "sass": "^1.109.0",
     "sass-loader": "^17.2.0",
     "style-loader": "^4.0.0",
     "svg-gauge": "^1.0.7",
     "vazirmatn": "^33.0.3",
-    "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3"
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
@@ -33,7 +33,7 @@
     "mini-css-extract-plugin": "^2.10.2",
     "postcss": "^8.5.35",
     "postcss-loader": "^8.2.2",
-    "rtlcss": "^4.5.0",
+    "rtlcss": "^4.6.0",
     "typescript": "^7.1.2"
   },
   "overrides": {
